@@ -4,8 +4,6 @@ I'm an **MS in Business Analytics student at UC Irvine** (Paul Merage School of 
 
 Now I use **SQL, Python and Excel** to turn data into business decisions.
 
-**Looking for:** Summer 2027 internships and full-time roles starting September 2027 in **strategy & operations, marketing analytics, product and business analytics**. Open to roles anywhere in the US.
-
 ### Projects
 
 | Project | What I found | Tools |
